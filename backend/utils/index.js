@@ -1,0 +1,12 @@
+export { readDegreePlan } from './readdegreeplan.js';
+export { calculateCoursePriority } from './prioritymap.js';
+export { mapMajorToDegreeCode } from './maptodegreecode.js'; 
+export { bestCreditSubset } from './bestCreditSubset.js';
+export { buildPrerequisiteMap } from './mapPrerequisites.js';
+export { countCourseCredits } from './getcredits.js';
+export { fetchCourseTimes } from './fetchCourseTimes.js';
+export { attachCourseRatings } from './getCourseRatings.js';
+export { prereqMet } from './prereqMet.js';
+export { timesOverlap, courseConflicts } from './courseConflicts.js';
+export { generateRequiredCourses } from './getReqCourseload.js';
+export { fetchRequiredCourses } from './fetchRequiredCourses.js';
